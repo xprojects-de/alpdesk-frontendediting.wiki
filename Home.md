@@ -4,9 +4,9 @@
 
 Beim Rollover über das jeweilige Element wird Dieses aktive farblich markiert.
 
-## "Click" oder "Rechts-Klick" auf Element
+## "Klick" oder "Rechts-Klick" auf Element
 
-Über einen "Click" oder "Rechts-Klick" auf das Element wird Dieses zum Bearbeiten aktiviert und die ItemBar erscheint.
+Über einen "Klick" oder "Rechts-Klick" auf das Element wird Dieses zum Bearbeiten aktiviert und die ItemBar erscheint.
 
 # Zusätzliche Informationen < v1.1:
 
