@@ -1,3 +1,7 @@
+# Zusätzliche Informationen >= v1.2:
+
+Durch den Umstieg auf Twig und eine eigene BackedRoute im Backend wird das FrontendEditing bei den Benutzer-/Gruppeneinstellungen nun in der Section "Frontend-Editing" für den jeweiligen/jeweilige Benutzer/Gruppe aktiviert/deaktiviert.
+
 # Zusätzliche Informationen >= v1.1:
 
 ## Rollover über Element
