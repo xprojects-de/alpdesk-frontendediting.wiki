@@ -2,6 +2,9 @@
 
 Durch den Umstieg auf Twig und eine eigene BackedRoute im Backend wird das FrontendEditing bei den Benutzer-/Gruppeneinstellungen nun in der Section "Frontend-Editing" für den jeweiligen/jeweilige Benutzer/Gruppe aktiviert/deaktiviert.
 
+... und in ab v1.2 sind weniger Bugs drinnen in Bezug auf die copy/cut-Features! Da gibt es in v1.1 eventuell "Datensatzleichen" in der DB!
+**=> Also update auf 1.2 :-)**
+
 # Zusätzliche Informationen >= v1.1:
 
 ## Rollover über Element
